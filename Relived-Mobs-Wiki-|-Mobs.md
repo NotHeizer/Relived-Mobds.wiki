@@ -32,5 +32,7 @@ Damage: 2 Hearts
 
 Drop: none
 
+Special: Piranhas have 4 Variants, the normal, the Green, the Spottet and the Black (the black one is rare)
+
 
 ![Piranhas](https://cdn.discordapp.com/attachments/848144044931809280/975749971167039558/Piranhas.png)
