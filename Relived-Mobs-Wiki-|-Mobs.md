@@ -21,7 +21,7 @@ Drop: Beluga fat
 
 
 ## Piranha
-Piranhas are small and really agressiv fish. They are small and fast and deal a lot of damage to you if you don't wear armor. But they are pretty weak, so you might hit it as fast as you can.
+Piranhas are small and really aggressive fish. They are fast and deal a lot of damage to you if you don't wear armor. But they are pretty weak, so you might hit them as fast as you can.
 
 
 Name: Piranha
